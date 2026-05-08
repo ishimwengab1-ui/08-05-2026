@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: 400;
+            line-height: 1;
+
+        }
+        .container{
+            display: grid;
+            padding: 16px;
+            background-color: aquamarine;
+            grid-template-columns:repeat(4, 2fr);
+            align-items: center;
+            justify-items:end ;
+            grid-template-rows: 2fr 2fr;
+            gap: 20px;
+        }
+        .child{
+            font-size: 20px;
+            padding: 15px;
+            background-color: lightcoral;
+        }
+        .child--1{
+            background-color: lightblue;
+            
+        }
+        .child--2{
+            background-color: lightgreen;
+        }
+        .child--3{
+            background-color: lightpink;
+        }
+        .child--4{
+            background-color: lightyellow;
+
+        }
+        .child--5{
+            background-color: lightgray;
+            grid-column: -1/-2;
+                }
+       .child--6{
+            background-color: lightsteelblue;
+            grid-column: 3/4;
+            grid-row: 2/4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child child--1">Item 1</div>
+        <div class="child child--2">Item 2</div>
+        <div class="child child--3">Item 3</div>
+        <div class="child child--4">Item 4</div>
+        <div class="child child--5">Item 5</div>
+        <div class="child child--6">Item 6</div>
+    </div>
+</body>
+</html>
